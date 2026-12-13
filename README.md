@@ -6,9 +6,9 @@ This repository contains Python projects developed to improve my programming and
 
 ## Projects
 
-### 1. Python Chatbot
+###  Python Chatbot and API Monitor
 - Developed using Python.
-- Interactive Chatbot and API Monitor functionality.
+- Interactive Chatbot  and API Monitor functionality.
 - Designed for basic user conversations.
 
 ## Technologies Used
