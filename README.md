@@ -13,8 +13,9 @@ This repository contains Python projects developed to improve my programming and
 
 ## Technologies Used
 - Python
-- Flask (if applicable)
-- SQLite (if applicable)
+- Flask 
+- SQLite
+- Requests
 
 ## Author
 GitHub: [@utkrs-dev](https://github.com/utkrs-dev)
